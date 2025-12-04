@@ -1,14 +1,14 @@
 <h2 align="left">Hi 👋! My name is Prathamesh</h2>
 
+<img align="right" height="171" src="https://media.tenor.com/3odQw0NS2ZIAAAAi/one-piece-op.gif"  />
+
 - 🔍 Data Analyst who loves uncovering insights & telling stories with data.
 - 🛠️ Skilled in MySQL, Power BI, and Excel and learning python. 
 - 🚀 Working on projects that upskill me and contribute to future impact & research  
 - 🏐 When I'm not crunching numbers, you’ll find me smashing spikes on the volleyball court!  
 - 🚀 Curious. Creative. Brave. Always exploring!
 
-###
 
-<img align="right" height="171" src="https://media.tenor.com/3odQw0NS2ZIAAAAi/one-piece-op.gif"  />
 
   
 ###
