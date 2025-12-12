@@ -5,7 +5,7 @@
 - 🔍 Data Analyst who loves uncovering insights & telling stories with data.
 - 🛠️ Skilled in MySQL, Power BI, and Excel and learning python. 
 - 🚀 Working on projects that upskill me and contribute to future impact & research  
-- 🏐 When I'm not crunching numbers, you’ll find me smashing spikes on the volleyball court!  
+- 🏐 When I'm not crunching numbers, you’ll find me draw some doodles
 - 🚀 Curious. Creative. Brave. Always exploring!
 
 
