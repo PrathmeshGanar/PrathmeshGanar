@@ -47,8 +47,8 @@
 
 ###
 # 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=Prachicodes111&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Prachicodes111&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://nirzak-streak-stats.vercel.app/?user=PrathmeshGanar&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=PrathmeshGanar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ###
 
